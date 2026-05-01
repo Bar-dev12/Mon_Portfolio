@@ -1,6 +1,7 @@
 import "./globals.css";
 import BackToTop from '@/components/BackToTop';
 import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import type { Metadata } from "next";
 
 export default function RootLayout({
@@ -14,6 +15,7 @@ export default function RootLayout({
         {children}
         <BackToTop />
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
