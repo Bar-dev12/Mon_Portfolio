@@ -20,11 +20,19 @@ export default function RootLayout({
 }
 
 export const metadata: Metadata = {
-  title: "Jérémie Baruti | Développeur Full-Stack junior",
-  description: "Je suis Jérémie Baruti, développeur web junior Full-Stack. Découvrez mes projets, compétences et expériences dans le développement web.",
-  // Optionnel : pour les réseaux sociaux
+  metadataBase: new URL("https://bartportfolio.vercel.app"),
+  title: "Jérémie Baruti | Développeur Full-Stack junior à Kinshasa",
+  description: "Jérémie Baruti, développeur web full-stack junior à Kinshasa (RDC) : applications web et desktop avec PHP/Laravel, React/Next.js et Tailwind CSS. Découvrez mes projets, compétences et expériences.",
+  keywords: ["Jérémie Baruti", "développeur full-stack", "Kinshasa", "RDC", "Laravel", "React", "Next.js", "portfolio"],
+  alternates: { canonical: "/" },
+  // Aperçu lors d'un partage sur WhatsApp, LinkedIn, Facebook…
   openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    url: "/",
+    siteName: "Jérémie Baruti | Portfolio",
     title: "Jérémie Baruti | Portfolio",
-    description: "Découvrez mes projets et réalisations web.",
+    description: "Développeur web full-stack junior à Kinshasa. Découvrez mes projets et réalisations.",
+    images: [{ url: "/images/jeremie_baruti.webp", alt: "Jérémie Baruti" }],
   },
 };
