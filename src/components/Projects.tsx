@@ -26,12 +26,21 @@ export default function Projects() {
     // h-full permet à toutes les cartes de s'aligner sur la plus grande du conteneur flex
     <div className="group bg-slate-900/40 border border-slate-800 rounded-3xl overflow-hidden hover:border-cyan-400/30 transition-all duration-500 flex flex-col h-full">
       <div className="relative h-48 w-full overflow-hidden flex-shrink-0">
-        <Image 
-          src={project.thumbnail}
-          alt={project.title}
-          fill
-          className="object-cover group-hover:scale-105 transition-transform duration-500"
-        />
+        {project.thumbnail ? (
+          <Image
+            src={project.thumbnail}
+            alt={project.title}
+            fill
+            className="object-cover group-hover:scale-105 transition-transform duration-500"
+          />
+        ) : (
+          // Visuel de remplacement quand le projet n'a pas encore de capture d'écran
+          <div className="absolute inset-0 bg-linear-to-br from-slate-800 via-slate-900 to-cyan-950 flex items-center justify-center">
+            <span className="text-3xl font-black text-cyan-400/40 tracking-widest uppercase text-center px-6">
+              {project.title}
+            </span>
+          </div>
+        )}
         {isPending && (
           <div className="absolute inset-0 bg-slate-950/40 backdrop-blur-[2px] flex items-center justify-center">
             <span className="bg-amber-500/20 border border-amber-500/50 text-amber-500 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest flex items-center gap-2">

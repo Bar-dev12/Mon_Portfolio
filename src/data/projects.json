@@ -7,8 +7,12 @@
     "year": "2025",
     "role": "Développeur Full-Stack",
     "collaborators": [],
-    "stack": ["PHP", "Bootstrap", "FFmpeg"],
-    "description": "Migration d'un site statique vers une plateforme dynamique avec gestion d'adhésions.",
+    "stack": [
+      "PHP",
+      "Bootstrap",
+      "FFmpeg"
+    ],
+    "description": "Migration d'un site statique vers une plateforme dynamique avec gestion des adhésions.",
     "challenge": "Optimisation vidéo multi-résolution avec FFmpeg.",
     "thumbnail": "/images/projects/arep-thumb.png",
     "category": "Web",
@@ -23,7 +27,10 @@
     "year": "2025",
     "role": "Développeur Full-Stack",
     "collaborators": [],
-    "stack": ["PHP", "Bootstrap", "FFmpeg"],
+    "stack": [
+      "PHP",
+      "Bootstrap"
+    ],
     "description": "Système de facturation en ligne pour les services de Congolese Youth, avec génération de factures PDF et gestion des paiements.",
     "challenge": "",
     "thumbnail": "/images/projects/youtherp.png",
@@ -39,13 +46,17 @@
     "year": "2026",
     "role": "Développeur Full-Stack",
     "collaborators": [],
-    "stack": ["PHP", "MikroTik", "Tailwind CSS"],
+    "stack": [
+      "PHP",
+      "MikroTik",
+      "Tailwind CSS"
+    ],
     "description": "Portail captif personnalisé pour un réseau local avec monitoring statistique en PHP.",
     "challenge": "",
     "thumbnail": "/images/projects/lwifi.png",
     "category": "Web",
     "link": "#",
-    "github": "https://github.com/Bar-dev12/autoleka.git"
+    "github": "#"
   },
   {
     "id": "site-congolese-youth",
@@ -55,7 +66,11 @@
     "year": "2025",
     "role": "Développeur Full-Stack",
     "collaborators": [],
-    "stack": ["PHP", "CSS", "Tailwind CSS"],
+    "stack": [
+      "PHP",
+      "CSS",
+      "Tailwind CSS"
+    ],
     "description": "Site web de l'entreprise Congolese Youth, offrant une vitrine en ligne pour leurs services et activités.",
     "thumbnail": "/images/projects/cy-site.png",
     "category": "Web",
@@ -69,8 +84,15 @@
     "duration": "En cours",
     "year": "2026",
     "role": "Développeur Full-Stack",
-    "collaborators": ["Charles MUKENDI", "Jean KABONGO"],
-    "stack": ["Laravel", "MySQL", "React"],
+    "collaborators": [
+      "Charles MUKENDI",
+      "Jean KABONGO"
+    ],
+    "stack": [
+      "Laravel",
+      "MySQL",
+      "React"
+    ],
     "description": "Système complet de gestion et publication des résultats universitaires.",
     "thumbnail": "/images/projects/e-result.webp",
     "category": "Web",
@@ -85,9 +107,13 @@
     "year": "2026",
     "role": "Développeur Full-Stack",
     "collaborators": [],
-    "stack": ["C#", ".NET", "SQL Server"],
+    "stack": [
+      "C#",
+      ".NET",
+      "SQL Server"
+    ],
     "description": "Application desktop de gestion de stock et de facturation pour officines pharmaceutiques.",
-    "thumbnail": "/images/projects/pharmacie.webp",
+    "thumbnail": "",
     "category": "Desktop",
     "link": "#",
     "github": "#"
@@ -99,8 +125,16 @@
     "duration": "En cours",
     "year": "2026",
     "role": "Développeur Full-Stack",
-    "collaborators": ["Greg Kot", "Wise"],
-    "stack": ["Laravel", "Next.js", "PostgreSQL", "Tailwind CSS"],
+    "collaborators": [
+      "Greg Kot",
+      "Wise"
+    ],
+    "stack": [
+      "Laravel",
+      "Next.js",
+      "PostgreSQL",
+      "Tailwind CSS"
+    ],
     "description": "Application web de gestion commerciale multi-boutiques, incluant gestion des produits, clients, ventes et rapports statistiques.",
     "thumbnail": "/images/projects/MyStore.webp",
     "category": "Web",

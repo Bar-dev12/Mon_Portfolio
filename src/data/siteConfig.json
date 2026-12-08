@@ -1,33 +1,39 @@
 {
   "logo": "< bartdev />",
-
   "personal": {
     "firstName": "Jérémie",
     "lastName": "Baruti",
     "location": "Kinshasa, RDC",
     "phone": "+243 812 290 362",
     "role": "Développeur Web Full-Stack",
-    "bio": "Detenteur d'un graduat en Informatique de Gestion dans l'analyse et programmation, des plusieurs formations certifiées et personnelles, et avec une expérience en PHP, Laravel, React et Tailwind CSS, je suis passionné par la résolution de problèmes complexes et la création de solutions innovantes. Mon objectif est de contribuer à des projets significatifs qui ont un impact positif sur les utilisateurs finaux.",
-    "description": "Je suis un développeur web junior full-stack basé à Kinshasa, RDC, qui se spécialise dans la création d'applications modernes et performantes. Avec une expérience en PHP, Laravel, React et Tailwind CSS, je suis passionné par la résolution de problèmes complexes et la création de solutions innovantes. Mon objectif est de contribuer à des projets significatifs qui ont un impact positif sur les utilisateurs finaux.",
+    "bio": "Diplômé d'un graduat en informatique de gestion (analyse et programmation) et titulaire de plusieurs formations certifiées, je développe des applications web et desktop avec PHP/Laravel, React/Next.js et Tailwind CSS. J'allie le développement à une expérience terrain en gestion de stock et en support informatique, ce qui m'aide à concevoir des outils concrets, pensés pour leurs utilisateurs.",
+    "description": "Développeur web full-stack junior basé à Kinshasa, je conçois des applications modernes et performantes avec PHP/Laravel, React/Next.js et Tailwind CSS. J'aime résoudre des problèmes concrets et créer des outils qui simplifient le travail de leurs utilisateurs.",
     "avatar": "/images/jeremie_baruti.webp",
     "footeravatar": "/images/bart.webp"
   },
-
   "languages": [
-    { "name": "Français", "level": "Très bon" },
-    { "name": "Anglais", "level": "Intermédiaire" },
-    { "name": "Lingala", "level": "Courant" }
+    {
+      "name": "Français",
+      "level": "Très bon"
+    },
+    {
+      "name": "Anglais",
+      "level": "Intermédiaire"
+    },
+    {
+      "name": "Lingala",
+      "level": "Courant"
+    }
   ],
-
   "contact": {
     "email": "jeremie.mondongab@gmail.com",
     "socials": {
       "whatsapp": "https://wa.me/243812290362",
       "facebook": "https://web.facebook.com/jeremie.baruti.2025",
-      "linkedin": "https://www.linkedin.com/in/jérémie-baruti-5226b8252?",
+      "linkedin": "https://www.linkedin.com/in/j%C3%A9r%C3%A9mie-baruti-5226b8252",
       "github": "https://github.com/Bar-dev12"
     },
-    "portfolio":"https://bartportfolio.vercel.app/",
+    "portfolio": "https://bartportfolio.vercel.app/",
     "copyright": "2026 Kinshasa, RDC"
   }
 }

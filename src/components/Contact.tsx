@@ -38,7 +38,7 @@ export default function Contact() {
                     Un projet en <span className="text-cyan-400">tête ?</span>
                     </h2>
                     <p className="text-slate-400 text-lg mb-8 max-w-xl mx-auto lg:mx-0 italic">
-                    &quot;Besoin d&apos;un site, d&apos;une application web ou Desktop ? Où simplement d&apos;une collaboration sur un projet ? Discutons en.&quot;
+                    &quot;Besoin d&apos;un site, d&apos;une application web ou Desktop ? Ou simplement d&apos;une collaboration sur un projet ? Discutons-en.&quot;
                     </p>
 
                     <div className="flex flex-wrap justify-center lg:justify-start gap-4 w-full max-w-xl mx-auto lg:mx-0">
@@ -47,7 +47,7 @@ export default function Contact() {
                             <div className="p-2 bg-cyan-500 rounded-lg text-slate-950 group-hover:scale-110 transition-transform">
                             <Mail size={20} />
                             </div>
-                            <span className="font-bold pl-5">Contact par Mail</span>
+                            <span className="font-bold pl-5">Contact par e-mail</span>
                         </a>
 
                         {/* CTA WhatsApp */}
@@ -81,7 +81,7 @@ export default function Contact() {
             <div className="bg-cyan-500 h-5 w-1 hidden md:flex"></div>
             <div className="text-[10px] md:text-xs text-slate-500 text-right">
                 &copy; {contact.copyright} | {personal.firstName} {personal.lastName}. <br className="md:hidden" />
-                Bati avec <span className="text-cyan-600">Next.js</span>
+                Conçu avec <span className="text-cyan-600">Next.js</span>
             </div>
             </div>
         </div>
